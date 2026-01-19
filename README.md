@@ -6,6 +6,8 @@ Local Dev Assets Manager is a Windows desktop application built with WPF (.NET 8
 
 <img width="1114" height="749" alt="image" src="https://github.com/user-attachments/assets/8c9aa3e8-c73b-4b32-9eee-4fe7bb52d9a1" />
 
+<img width="1105" height="443" alt="image" src="https://github.com/user-attachments/assets/0f1d330e-bcde-48f1-aed9-68493a52eead" />
+
 
 ## ✨ Key Features
 
